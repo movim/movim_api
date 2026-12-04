@@ -117,9 +117,7 @@ ul.list.servers li:not(.subheader)>div p span.status {
 }
 
 ul.list.servers li:not(.subheader) a.button {
-    position: absolute;
-    right: 1rem;
-    top: 13rem;
+    margin-bottom: 1rem;
 }
 
 ul#servers li>img {

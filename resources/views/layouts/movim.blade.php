@@ -13,27 +13,27 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="https://mov.im/colors?t=1685554603" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/style.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/notification.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/header.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/listn.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/grid.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/article.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/form.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/icon.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/dialog.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/drawer.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/card.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/table.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/color.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/block.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/menu.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/fonts.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/title.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/typo.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?2" type="text/css" />
-    <link rel="stylesheet" href="https://mov.im/theme/css/chip.css?2" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/style.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/notification.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/header.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/listn.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/grid.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/article.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/form.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/icon.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/dialog.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/drawer.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/card.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/table.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/color.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/block.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/menu.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/fonts.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/title.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/typo.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?3" type="text/css" />
+    <link rel="stylesheet" href="https://mov.im/theme/css/chip.css?3" type="text/css" />
 
     <link rel="stylesheet" href="/css/movim.css?12" type="text/css" />
 
@@ -108,7 +108,7 @@
     </section>
 
     <!-- Scripts -->
-    <script src="/js/scripts.js?2"></script>
+    <script src="/js/scripts.js?3"></script>
 </body>
 
 </html>
