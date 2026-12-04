@@ -29,7 +29,7 @@
                     </span>
                     <div class="username">
                         <label for="username">Username</label>
-                        <input placeholder="username" oninput="checkUsername()" required="" pattern="^[^\u0000-\u001f\u0020\u0022\u0026\u0027\u002f\u003a\u003c\u003e\u0040\u007f\u0080-\u009f\u00a0]+$" name="username" type="text" id="username">
+                        <input placeholder="username" value="{{ old('username') }}" oninput="checkUsername()" required="" pattern="^[^\u0000-\u001f\u0020\u0022\u0026\u0027\u002f\u003a\u003c\u003e\u0040\u007f\u0080-\u009f\u00a0]+$" name="username" type="text" id="username">
                     </div>
                     <div class="at">
                         <span style="color: gray;
@@ -86,7 +86,7 @@
                     </span>
                     <div>
                         <label for="email">Email (optional)</label>
-                        <input placeholder="username@server.com" name="email" type="text" id="email">
+                        <input placeholder="username@server.com" name="email" type="text" id="email" value="{{ old('email') }}">
                         <span class="supporting"><i class="material-symbols">lightbulb</i> Set your email could allow you to recover your password. It can also be set or removed later.</span>
                     </div>
                 </li>
