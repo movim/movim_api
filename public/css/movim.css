@@ -77,27 +77,19 @@ header {
 }
 
 #registration_form .domain {
-    position: absolute;
-    right: 0;
-    width: 17rem;
+    flex: 0 0 25%;
 }
 
 #registration_form .at {
-    position: absolute;
-    right: 17.5rem;
-    top: 4.25rem;
+    text-align: center;
 }
 
 #registration_form .username {
-    width: calc(100% - 20rem);
+    flex: 0 0 60%;
 }
 
 #registration_form .username input {
     text-align: right;
-}
-
-#registration_form .email_info {
-    min-height: 7rem;
 }
 
 ul.list.servers li:not(.subheader) {
