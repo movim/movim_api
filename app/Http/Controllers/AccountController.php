@@ -2,18 +2,16 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-use Illuminate\Support\Str;
-use Illuminate\Support\Facades\Auth;
-use Illuminate\Support\Facades\Mail;
-use Illuminate\Validation\Rule;
-
-use GuzzleHttp\Exception\RequestException;
-
 use App\Account;
 use App\Libraries\EjabberdAPI;
 use App\Libraries\StringPrep;
 use App\Mail\AuthenticationLink;
+use GuzzleHttp\Exception\RequestException;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
 
 class AccountController extends Controller
 {
@@ -31,14 +29,14 @@ class AccountController extends Controller
     public function resolveNickname(Request $request, string $nickname)
     {
         return response()->json([
-            'username' => StringPrep::resolve($nickname)
+            'username' => StringPrep::resolve($nickname),
         ]);
     }
 
     public function panel(Request $request)
     {
         return view('accounts.panel', [
-            'account' => $request->user()
+            'account' => $request->user(),
         ]);
     }
 
@@ -46,10 +44,10 @@ class AccountController extends Controller
     {
         $request->validate(['username' => 'required|ends_with:@movim.eu,@jappix.com']);
 
-        list($username, $domain) = explode('@', $request->input('username'));
+        [$username, $domain] = explode('@', $request->input('username'));
 
         $api = new EjabberdAPI;
-        if (!$api->checkAccount($username, $domain)) {
+        if (! $api->checkAccount($username, $domain)) {
             return view('accounts.recover')->withErrors(['username' => 'Invalid account']);
         }
 
@@ -58,7 +56,7 @@ class AccountController extends Controller
             'domain' => $domain,
         ])->first();
 
-        if (!$account) {
+        if (! $account) {
             $account = new Account;
             $account->username = $username;
             $account->domain = $domain;
@@ -82,7 +80,7 @@ class AccountController extends Controller
         }
 
         return view('accounts.auth_requested', [
-            'email' => $email
+            'email' => $email,
         ]);
     }
 
@@ -108,15 +106,15 @@ class AccountController extends Controller
     public function changePassword(Request $request)
     {
         return view('accounts.change_password', [
-            'account' => $request->user()
+            'account' => $request->user(),
         ]);
     }
 
     public function setChangePassword(Request $request)
     {
         $this->validate($request, [
-            'h-captcha-response'    => 'required|HCaptcha',
-            'password'              => 'required|confirmed|min:8'
+            'h-captcha-response' => 'required|HCaptcha',
+            'password' => 'required|confirmed|min:8',
         ]);
 
         $account = $request->user();
@@ -170,15 +168,17 @@ class AccountController extends Controller
             return view('accounts.disabled');
         }*/
 
-        if (!config('app.xmpp_registration')) return;
+        if (! config('app.xmpp_registration')) {
+            return;
+        }
 
         $this->validate($request, [
-            'email'                 => 'email|nullable',
-            'username'              => 'required|alpha_dash|between:4,20',
-            'legals'                => 'required',
-            'domain'                => ['required', Rule::in($this->domains)],
-            'h-captcha-response'    => 'required|HCaptcha',
-            'password'              => 'required|confirmed|between:8,100'
+            'email' => 'email|nullable',
+            'username' => 'required|alpha_dash|between:4,20',
+            'legals' => 'required',
+            'domain' => ['required', Rule::in($this->domains)],
+            'h-captcha-response' => 'required|HCaptcha',
+            'password' => 'required|confirmed|between:8,100',
         ]);
 
         $username = StringPrep::resolve($request->input('username'));
@@ -228,8 +228,8 @@ class AccountController extends Controller
             $account->save();
 
             return view('accounts.created', [
-                'jid'       => $username . '@' . $request->input('domain'),
-                'referer'   => $request->input('referer')
+                'jid' => $username . '@' . $request->input('domain'),
+                'referer' => $request->input('referer'),
             ]);
         } catch (RequestException $exception) {
             if ($exception->getCode() == 409) {
@@ -253,7 +253,7 @@ class AccountController extends Controller
     public function uploaded(Request $request)
     {
         return view('accounts.uploaded', [
-            'account' => $request->user()
+            'account' => $request->user(),
         ]);
     }
 }

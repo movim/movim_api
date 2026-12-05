@@ -12,18 +12,18 @@ class EjabberdAPI
     {
         $this->client = new Client([
             'base_uri' => config('imaptoxmpp.ejabberd_api'),
-            'timeout'  => 2.0,
+            'timeout' => 2.0,
         ]);
     }
 
     public function checkAccount(string $username, string $domain): bool
     {
-        return ((string)$this->client->request('POST', 'check_account', [
+        return (string) $this->client->request('POST', 'check_account', [
             'json' => [
                 'user' => $username,
                 'host' => $domain,
-            ]
-        ])->getBody() == '0');
+            ],
+        ])->getBody() == '0';
     }
 
     public function sendMessage(string $to, string $subject, string $body)
@@ -34,8 +34,8 @@ class EjabberdAPI
                 'from' => config('imaptoxmpp.xmpp_from'),
                 'to' => $to,
                 'subject' => $subject,
-                'body' => $body
-            ]
+                'body' => $body,
+            ],
         ]);
     }
 
@@ -45,8 +45,8 @@ class EjabberdAPI
             'json' => [
                 'user' => $user,
                 'host' => $host,
-                'password' => $password
-            ]
+                'password' => $password,
+            ],
         ]);
     }
 
@@ -58,8 +58,8 @@ class EjabberdAPI
                 'host' => $host,
                 'name' => 'EMAIL',
                 'subname' => 'USERID',
-                'content' => $email
-            ]
+                'content' => $email,
+            ],
         ]);
     }
 
@@ -70,25 +70,26 @@ class EjabberdAPI
                 'user' => $user,
                 'host' => $host,
                 'newpass' => $password,
-            ]
+            ],
         ]);
     }
 
     public function getEmail(string $user, string $host): ?string
     {
         try {
-            $json = (string)$this->client->request('POST', 'get_vcard2', [
+            $json = (string) $this->client->request('POST', 'get_vcard2', [
                 'json' => [
                     'user' => $user,
                     'host' => $host,
                     'name' => 'EMAIL',
-                    'subname' => 'USERID'
-                ]
+                    'subname' => 'USERID',
+                ],
             ])->getBody();
 
-            if (!empty($json)) {
+            if (! empty($json)) {
                 $json = \json_decode($json);
-                return (string)$json->content;
+
+                return (string) $json->content;
             }
 
             return null;

@@ -1,5 +1,8 @@
 <?php
 
+use App\Account;
+use App\User;
+
 return [
 
     /*
@@ -72,12 +75,12 @@ return [
     'providers' => [
         'users' => [
             'driver' => 'eloquent',
-            'model' => App\User::class,
+            'model' => User::class,
         ],
 
         'accounts' => [
             'driver' => 'eloquent',
-            'model' => App\Account::class,
+            'model' => Account::class,
         ],
     ],
 

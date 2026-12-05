@@ -8,6 +8,7 @@ use Illuminate\Console\Command;
 class RefreshServers extends Command
 {
     protected $signature = 'app:refresh-servers';
+
     protected $description = 'Refresh the existing servers';
 
     public function handle()

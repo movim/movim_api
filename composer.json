@@ -17,7 +17,8 @@
         "movim/feedcleaner": "dev-master#e34e0e8"
     },
     "require-dev": {
-        "fzaninotto/faker": "~1.4"
+        "fzaninotto/faker": "~1.4",
+        "laravel/pint": "^1.32"
     },
     "autoload": {
         "classmap": [

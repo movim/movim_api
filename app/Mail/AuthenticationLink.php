@@ -9,9 +9,12 @@ use Illuminate\Queue\SerializesModels;
 
 class AuthenticationLink extends Mailable
 {
-    use Queueable, SerializesModels;
+    use Queueable;
+    use SerializesModels;
 
-    public function __construct(private Account $account) {}
+    public function __construct(private Account $account)
+    {
+    }
 
     public function build()
     {

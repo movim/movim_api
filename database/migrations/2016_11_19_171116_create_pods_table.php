@@ -1,8 +1,8 @@
 <?php
 
-use Illuminate\Support\Facades\Schema;
-use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
 
 class CreatePodsTable extends Migration
 {
@@ -13,8 +13,7 @@ class CreatePodsTable extends Migration
      */
     public function up()
     {
-        Schema::create('pods', function(Blueprint $table)
-        {
+        Schema::create('pods', function (Blueprint $table) {
             $table->increments('id');
             $table->string('url')->unique();
             $table->string('description');
@@ -41,6 +40,6 @@ class CreatePodsTable extends Migration
      */
     public function down()
     {
-		Schema::drop('pods');
+        Schema::drop('pods');
     }
 }

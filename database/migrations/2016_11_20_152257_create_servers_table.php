@@ -1,8 +1,8 @@
 <?php
 
-use Illuminate\Support\Facades\Schema;
-use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
 
 class CreateServersTable extends Migration
 {
@@ -13,8 +13,7 @@ class CreateServersTable extends Migration
      */
     public function up()
     {
-        Schema::create('servers', function(Blueprint $table)
-        {
+        Schema::create('servers', function (Blueprint $table) {
             $table->increments('id');
             $table->string('title')->required();
             $table->string('domain', 30)->unique();

@@ -1,6 +1,9 @@
 <?php
 
+use App\Providers\AppServiceProvider;
+use Scyllaly\HCaptcha\HCaptchaServiceProvider;
+
 return [
-    App\Providers\AppServiceProvider::class,
-    Scyllaly\HCaptcha\HCaptchaServiceProvider::class,
+    AppServiceProvider::class,
+    HCaptchaServiceProvider::class,
 ];

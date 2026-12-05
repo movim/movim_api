@@ -14,7 +14,9 @@ Route::post('/parse', [FeedController::class, 'parse'])->name('parse');
 
 Route::get('/', [ServerController::class, 'index'])->name('servers.index');
 Route::name('servers.')->prefix('servers')->controller(ServerController::class)->group(function () {
-    Route::get('/', function () { return redirect('/'); });
+    Route::get('/', function () {
+        return redirect('/');
+    });
     Route::get('add', 'add')->name('add');
     Route::post('/', 'create')->name('create');
     Route::get('/confirmation/{token}', 'createConfirmation')->name('create_confirmation');
@@ -27,7 +29,7 @@ Route::name('accounts.')->prefix('account')->controller(AccountController::class
     Route::get('authenticate/{key}', 'authenticate')->name('authenticate');
     Route::get('recover', 'recover')->name('recover');
 
-    Route::middleware(['auth:panel'/*, 'auth.account'*/])->group(function () {
+    Route::middleware(['auth:panel'/* , 'auth.account' */])->group(function () {
         Route::get('panel', 'panel')->name('panel');
         Route::get('logout', 'logout')->name('logout');
         Route::get('password', 'changePassword')->name('changePassword');

@@ -24,7 +24,7 @@ class ServerController extends Controller
             }
         });
 
-        $servers = Server::whereDate('updated_at' , '>=', Carbon::today()->subHours( 2 ))->withCount('whitelist')->get();
+        $servers = Server::whereDate('updated_at', '>=', Carbon::today()->subHours(2))->withCount('whitelist')->get();
 
         $servers->each(function ($server) use ($currentVersion) {
             $server->outdated = substr($server->version, 1) != $currentVersion;
@@ -45,7 +45,7 @@ class ServerController extends Controller
                 'required',
                 new Domain,
             ],
-            'h-captcha-response'    => 'required|HCaptcha'
+            'h-captcha-response' => 'required|HCaptcha',
         ]);
 
         // Validation
@@ -57,11 +57,11 @@ class ServerController extends Controller
 
         $json = $response->json();
 
-        if (!version_compare(substr($json['version'], 1), '0.22.1', '>=')) {
+        if (! version_compare(substr($json['version'], 1), '0.22.1', '>=')) {
             return redirect()->back()->withErrors(['bad_version' => 'You need to have Movim v0.21.1 minimum']);
         }
 
-        if (!is_array($json)) {
+        if (! is_array($json)) {
             return redirect()->back()->withErrors(['not_a_server' => 'The domain doesn\'t host a valid Movim server']);
         }
 
@@ -85,7 +85,7 @@ class ServerController extends Controller
 
         return view('servers.create', [
             'json' => $json,
-            'domain' => $request->input('domain')
+            'domain' => $request->input('domain'),
         ]);
     }
 
@@ -108,7 +108,7 @@ class ServerController extends Controller
         $addServerToken->save();
 
         return view('servers.create_confirmation', [
-            'server' => $server
+            'server' => $server,
         ]);
     }
 }

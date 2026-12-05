@@ -121,7 +121,13 @@
                     </div>
                 </li>
 
-                <input class="button color oppose" style="margin-top: 3rem;" type="submit" value="Create">
+                <li>
+                    <div>
+                        <p>
+                            <input class="button color oppose" type="submit" value="Create my account">
+                        </p>
+                    </div>
+                </li>
             </ul>
 
         </form>

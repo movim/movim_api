@@ -31,21 +31,21 @@ class Server extends Model
 
         $json = $response->json();
 
-        if (!is_array($json)) {
+        if (! is_array($json)) {
             return 'Invalid JSON ' . $domain;
         }
 
         $this->domain = $domain;
-        $this->description = (string)$json['description'];
-        $this->population = (int)$json['population'];
-        $this->connected = (int)$json['connected'];
+        $this->description = (string) $json['description'];
+        $this->population = (int) $json['population'];
+        $this->connected = (int) $json['connected'];
 
         if (array_key_exists('maxsessions', $json)) {
-            $this->maxsessions = (int)$json['maxsessions'];
+            $this->maxsessions = (int) $json['maxsessions'];
         }
 
         if (array_key_exists('detabase', $json)) {
-            $this->database = (string)$json['database'];
+            $this->database = (string) $json['database'];
         }
 
         $this->banner = $json['banner'];
