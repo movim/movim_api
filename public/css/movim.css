@@ -146,6 +146,7 @@ ul#servers li>img.empty {
     object-fit: contain;
     margin: 0 auto;
     opacity: 0.15;
+    transform: translateX(0);
 }
 
 ul#servers li.outdated {
