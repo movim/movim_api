@@ -4,15 +4,18 @@
 
 <div class="container large">
 
-<ul class="list thick">
+<ul class="list thick info">
     <li>
+        <span class="primary icon gray">
+            <i class="material-symbols">info</i>
+        </span>
         <div>
             <a class="button oppose flat gray" href="{{ route('servers.add') }}">
                 <i class="material-symbols">add</i>
                 Add your server
             </a>
-            <p>Servers</p>
-            <p class="all">Movim is federated, the network is composed by many <b>servers</b>.<br />You can choose to join the one you prefer and still share with the users of all the others.</p>
+            <p></p>
+            <p class="all">Movim is a federated network consisting of multiple servers.<br /> Choose whichever server you like. You can still share and interact with users on all the others.</p>
         </div>
     </li>
 </ul>
@@ -67,7 +70,10 @@
                 <p class="line two">{{ $server->description}}</p>
 
                 <p title="Connected / Total population">
-                    <i class="material-symbols icon-text icon green fill">circle</i> {{ $server->connected }} online <i class="material-symbols icon-text icon fill">circle</i> {{ $server->abbreviatedPopulation }} members
+                    @if ($server->connected > 0)
+                    <i class="material-symbols icon-text icon green fill">circle</i> {{ $server->connected }} online
+                    @endif
+                    <i class="material-symbols icon-text icon fill">circle</i> {{ $server->abbreviatedPopulation }} members
 
                     <span class="status">
                         @if ($server->whitelist()->count() > 0)

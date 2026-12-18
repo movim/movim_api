@@ -35,7 +35,6 @@ body>section {
     display: block;
 
     box-sizing: border-box;
-    border-radius: 1rem 1rem 0 0;
     min-height: 100vh;
 }
 
@@ -46,10 +45,15 @@ footer {
 body>section .container {
     max-width: 640px;
     margin: 0 auto;
+    padding-top: 1rem;
 }
 
 body>section .container.large {
     max-width: 1024px;
+}
+
+body>section .container ul.info {
+    margin: 1rem 0;
 }
 
 header {
@@ -121,7 +125,7 @@ ul#servers li a:before {
     left: 0px;
 }
 
-ul#servers li i.icon-text {
+ul#servers li:not(.subheader) i.icon-text {
     font-size: 1.75rem;
     vertical-align: sub;
 }
