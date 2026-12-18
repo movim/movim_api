@@ -40,11 +40,7 @@ body>section {
 }
 
 footer {
-    margin-top: 3rem;
-}
-
-footer hr {
-    margin-bottom: 2rem;
+    margin: 3rem;
 }
 
 body>section .container {
@@ -112,6 +108,24 @@ ul.list.servers li:not(.subheader) a.button {
     margin-bottom: 1rem;
 }
 
+ul#servers {
+    gap: 2rem;
+}
+
+ul#servers li a:before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+
+ul#servers li i.icon-text {
+    font-size: 1.75rem;
+    vertical-align: sub;
+}
+
 ul#servers li>img {
     min-height: 20rem;
     max-height: 20rem;
@@ -119,9 +133,15 @@ ul#servers li>img {
     transform: translateX(-2rem);
     max-width: calc(100% + 4rem);
     width: calc(100% + 4rem);
-    background-color: #DDD;
     padding: 0;
     margin-top: -1px;
+}
+
+ul#servers li>img.empty {
+    width: 11rem;
+    object-fit: contain;
+    margin: 0 auto;
+    opacity: 0.15;
 }
 
 ul#servers li.outdated {

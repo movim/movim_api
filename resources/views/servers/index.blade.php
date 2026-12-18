@@ -31,19 +31,9 @@
     </li>
 </ul>
 
-<!--<ul class="list">
-    <li class="subheader block large">
-        <div>
-            <p>
-                Servers
-                <span class="info">{{ $servers->count() }}</span>
-            </p>
-        </div>
-    </li>
-</ul>-->
 @php($restrictedSection = false)
 @php($outdatedSection = false)
-<ul id="servers" class="list card middle flex third servers">
+<ul id="servers" class="list card shadow active middle flex third servers">
     @foreach ($servers as $server)
         @if ($server->whitelist_count > 0 && $restrictedSection == false)
             <br />
@@ -64,21 +54,20 @@
             @php($outdatedSection = true)
         @endif
         <li class="block @if ($server->outdated) outdated @endif">
-            <img src="{{ $server->banner }}"/>
+            @if ($server->banner)
+                <img src="{{ $server->banner }}"/>
+            @else
+                <img class="empty" src="{{ asset('/img/logo.svg') }}">
+            @endif
             <div>
-                <a href="https://{{ $server->domain }}" target="_blank" class="button color green">
-                    <i class="material-symbols">login</i>
-                    Join
-                </a>
-
                 <p class="line">
                     <span class="info">{{ $server->version }}</span>
-                    {{ $server->domain }}
+                    <a href="https://{{ $server->domain }}" target="_blank">{{ $server->domain }}</a>
                 </p>
                 <p class="line two">{{ $server->description}}</p>
 
                 <p title="Connected / Total population">
-                    <i class="material-symbols icon-text icon green">people</i> {{ $server->connected }} @if($server->maxsessions > 0)/{{ $server->maxsessions }}@endif • Pop: {{ $server->abbreviatedPopulation }}
+                    <i class="material-symbols icon-text icon green fill">circle</i> {{ $server->connected }} online <i class="material-symbols icon-text icon fill">circle</i> {{ $server->abbreviatedPopulation }} members
 
                     <span class="status">
                         @if ($server->whitelist()->count() > 0)

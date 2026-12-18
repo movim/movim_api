@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?4" type="text/css" />
     <link rel="stylesheet" href="https://mov.im/theme/css/chip.css?4" type="text/css" />
 
-    <link rel="stylesheet" href="/css/movim.css?12" type="text/css" />
+    <link rel="stylesheet" href="/css/movim.css?13" type="text/css" />
     <link rel="stylesheet" href="/css/fonts.css?4" type="text/css" />
 
     <meta name="description" property="description" content="Explore and join the Movim network">
@@ -56,7 +56,6 @@
 
     <meta name="image" property="image" content="/img/banner.png">
 
-    <link rel="shortcut icon" href="img/favicon.ico" />
     <link rel="icon" type="image/png" href="img/48.png" sizes="48x48">
     <link rel="icon" type="image/png" href="img/96.png" sizes="96x96">
     <link rel="icon" type="image/png" href="img/128.png" sizes="128x128">
@@ -90,7 +89,6 @@
         @yield('content')
 
         <footer>
-            <hr />
             <ul class="list middle">
                 <li>
                     <div>
