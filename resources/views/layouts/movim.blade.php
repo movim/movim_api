@@ -47,9 +47,7 @@
     <meta property="og:image" content="/img/banner.png"/>
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:site" content="@Movim_Network">
     <meta name="twitter:title" content="{{ config('app.name', 'Laravel') }} @isset($title)· {{ $title }} @endisset">
-    <meta name="twitter:creator" content="@edhelas">
     <meta name="twitter:domain" content="join.movim.eu">
     <meta name="twitter:description" content="Explore and join the Movim network">
     <meta name="twitter:image" content="/img/banner.png"/>
