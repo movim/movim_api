@@ -28,6 +28,7 @@ return [
     */
 
     'env' => env('APP_ENV', 'production'),
+    'root_domain' => env('ROOT_DOMAIN', 'movim.eu'),
     'xmpp_registration' => env('XMPP_REGISTRATION', false),
     'ejabberd_path' => env('EJABBERD_PATH', '/opt/ejabberd/bin/ejabberdctl'),
     'ejabberd_upload_path' => env('EJABBERD_UPLOAD_PATH', '/upload'),

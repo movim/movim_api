@@ -79,7 +79,7 @@ class ServerController extends Controller
             $api->sendMessage(
                 $adminJid,
                 'Join Movim Server registration validation',
-                'You are currently registering your server on join.movim.eu, here is the unique link to confirm your registration: ' . route('servers.create_confirmation', $addServerToken->token)
+                'You are currently registering your server on ' . route('servers.index') . ', here is the unique link to confirm your registration: ' . route('servers.create_confirmation', $addServerToken->token)
             );
         }
 

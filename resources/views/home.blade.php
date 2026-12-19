@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Movim – Responsive web-based cross-platform XMPP client</title>
+
+    <meta name="description"
+        content="Movim is a kickass distributed blogging and messaging platform built on the industry-standard XMPP protocol" />
+
+    <meta property="og:title" content="Movim – Responsive web-based cross-platform XMPP client" />
+    <meta name="twitter:title" content="Movim – Responsive web-based cross-platform XMPP client" />
+    <meta property="og:description"
+        content="Movim is a kickass distributed blogging and messaging platform built on the industry-standard XMPP protocol" />
+    <meta name="twitter:description"
+        content="Movim is a kickass distributed blogging and messaging platform built on the industry-standard XMPP protocol" />
+    <meta property="og:url" content="{{ route('home') }}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="{{ asset('img/home/logo_square.png') }}" />
+    <meta name="twitter:image" content="{{ asset('img/home/logo_square.png') }}">
+    <link rel="me" href="https://piaille.fr/@movim" />
+    <link rel="icon" type="image/png" href="{{ asset('img/48.png') }}" sizes="48x48">
+    <link rel="icon" type="image/png" href="{{ asset('img/96.png') }}" sizes="96x96">
+    <link rel="icon" type="image/png" href="{{ asset('img/128.png') }}" sizes="128x128">
+    <link rel="stylesheet" href="{{ asset('css/home.css') }}?v={{ filemtime(public_path('css/home.css')) }}" />
+    <link rel="stylesheet" href="{{ asset('css/fonts.css') }}?v={{ filemtime(public_path('css/fonts.css')) }}" type="text/css" />
+
+    <meta name="viewport" content="width=device-width, user-scalable=no">
+</head>
+
+<body>
+    <header class="dark">
+        <nav class="flex full">
+            <ul>
+                <li>
+                    <img src="{{ asset('img/home/vectorial.svg') }}">
+                </li>
+                <li>
+                    <a target="_blank" href="https://mov.im/community/pubsub.movim.eu/Movim">
+                        Blog
+                    </a>
+                </li>
+                <li>
+                    <a rel="me" href="https://piaille.fr/@movim" target="_blank">
+                        Mastodon
+                    </a>
+                </li>
+                <li>
+                    <a href="#donate">
+                        Support Us
+                    </a>
+                </li>
+                <li class="oppose" title="Github">
+                    <a target="_blank" href="https://github.com/movim/movim">
+                        <i class="material-symbols">code</i>
+                    </a>
+                </li>
+                <li class="oppose" title="Official Chatroom">
+                    <a target="_blank" href="https://mov.im/login/Y95Ce5w2">
+                        <i class="material-symbols">forum</i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="flex full">
+            <div class="text-center">
+                <h1 class="main">Your Network, Your Rules.</h1>
+                <h3 class="main">Fully standard, decentralized and secured.<br />Chat, Share and Connect, without the compromise.</h3>
+
+                <a class="button main" href="https://mov.im"><i class="material-symbols fill">cloud</i>Join mov.im</a>
+                <a class="button" href="{{ route('servers.index') }}"><i class="material-symbols">globe</i> Pick another server</a>
+            </div>
+        </div>
+    </header>
+
+    <img class="on_desktop float-small" src="{{ asset('img/home/video.png') }}" style="position: absolute; width: 11rem; left: calc(50% + 17rem); top: 8rem; opacity: 0.8;">
+    <img class="on_desktop float-small" src="{{ asset('img/home/happy.png') }}" style="position: absolute; width: 13rem; left: calc(50% + 25rem); top: 16rem; opacity: 0.9;">
+    <img class="on_desktop float-small" src="{{ asset('img/home/text.png') }}" style="position: absolute; width: 9rem; right: calc(50% + 22rem); top: 6rem; opacity: 0.7;">
+    <img class="on_desktop float-small" src="{{ asset('img/home/tayo.png') }}" style="position: absolute; width: 8rem; right: calc(50% + 26rem); top: 13rem; opacity: 0.8;">
+    <img class="on_desktop float" src="{{ asset('img/home/pole.png') }}" style="position: absolute; width: 14rem; right: calc(50% + 28rem); top: 30rem;">
+    <img class="on_desktop float" src="{{ asset('img/home/redaction.png') }}" style="position: absolute; width: 14rem; right: calc(50% + 33rem); top: 17rem;">
+    <img class="on_desktop float" src="{{ asset('img/home/raton.png') }}" style="position: absolute; width: 17rem; left: calc(50% + 19rem); z-index: 1; top: 36rem;">
+
+    <div class="flex">
+        <div class="centered">
+            <content>
+                <h2>All your communications, in one place</h2>
+
+                <p>Movim brings together your chatrooms, news feed, stories, video-conferences in one simple interface that works seamlessly across your phone, tablet, and computer.</p>
+
+                <h2>Connect with others</h2>
+                <p>Movim relies on the <a href="https://xmpp.org/">XMPP network</a> allowing you to exchange with many people using other apps like <a href="https://conversations.im/">Conversations (Android)</a> or <a href="https://dino.im/">Dino (Desktop)</a>.</p>
+
+                <p>You can easily access and explore the content of the whole network and connect with all other Movim users instantly.</p>
+            </content>
+        </div>
+        <div style="overflow-y: hidden; width: fit-content;">
+            <div class="desktop" style="margin-left: 6rem;">
+                <div class="buttons"></div>
+                <div class="screen">
+                    <img src="{{ asset('img/home/home.webp') }}">
+                </div>
+            </div>
+
+            <div class="phone" style="margin-top: -30rem; margin-left: 3rem; margin-bottom: -6rem;">
+                <span class="icons">
+                    13:37
+                    <i class="material-symbols fill">notifications</i>
+                </span>
+                <span class="icons oppose">
+                    <i class="material-symbols">wifi</i>
+                    <i class="material-symbols">network_cell</i>
+                    <i class="material-symbols">battery_5_bar</i>
+                </span>
+                <div class="screen carousel">
+                    <img src="{{ asset('img/home/chat2.webp') }}">
+                    <img src="{{ asset('img/home/draw.webp') }}">
+                    <img src="{{ asset('img/home/xkcd.webp') }}">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="colored" id="fund">
+        <div class="flex full" style="background-color: rgba(0, 0, 0, 0.025); border-radius: 1rem; padding: 1rem; box-sizing: border-box;">
+
+                <h1>Fund Movim for 2026 <img class="emoji" src="https://mov.im/theme/img/emojis/svg/2728.svg"></h1>
+
+                <p>For <a href="https://en.wikipedia.org/wiki/Movim" target="_blank">the past 15 years</a>, <a href="#whoami">I have been dedicating my free time</a> to maintaining Movim, and I hope to continue doing so for years to come <img class="emoji" src="https://mov.im/cache/2e8fa414090ebc565970c2b85fb3cfca3b6999baf846806db7a1c13229df85d3_o.webp?t=1721388975">.</p>
+
+                <p>Each year, I incur various expenses to keep the project running smoothly. I also travel by train (<img src="https://mov.im/theme/img/emojis/svg/1f30d.svg" class="emoji"><img class="emoji" src="https://mov.im/theme/img/emojis/svg/1faf6.svg">) to attend hackathons where I can discuss the XMPP protocol and contribute to Movim's development.</p>
+
+                <p>On top of that, since 2018, I have reduced my regular work schedule to 80% in order to carve out at least one day per week to focus on the project.</p>
+                <p>If you'd like a full breakdown of the costs and objectives for 2026, feel free to check out the "<a href="https://mov.im/community/pubsub.movim.eu/Movim/help-movim-reach-its-goals-for-2026-LQext9">Fund Movim in 2026 to reach the goals</a>" blog post.
+                </p>
+
+                <div class="progress-bar" data-year-goal="10000€" >
+                    <span class="progress-bar-fill" style="width: 30%">2300€</span>
+                </div>
+                <div class="status-goals">
+                    <div class="goal" style="width: 10%"><span class="cost">1000€</span>Basic costs covered</div>
+                    <div class="goal" style="width: 7.5%"><span class="cost">1750€</span>Travel costs covered</div>
+                    <div class="goal" style="width: 25%"><span class="cost">5000€</span>2 days every month on Movim</div>
+                    <div class="goal" style="flex: auto;"><span class="cost"></span>1 day every week on Movim</div>
+                </div>
+
+                <div class="text-center" style="margin-top: 2rem">
+                    <a class="button" style="padding: 1rem 2rem; background-color: rgba(255, 87, 34, 1)" href="#donate">
+                        <i class="material-symbols">volunteer_activism</i>Donate
+                    </a>
+                </div>
+
+        </div>
+    </div>
+
+    <div class="colored gray">
+        <div class="flex">
+            <div>
+                <img src="{{ asset('img/home/network_movim.svg') }}" style="position: relative; right: 30rem; height: 45rem;">
+            </div>
+
+            <div class="centered">
+                <content>
+                    <h1>What is Movim?</h1>
+                    <h3>A powerful social platform for XMPP</h3>
+
+                    <p>When you setup Movim, it gives you a complete social and chat experience for the decentralized XMPP network.</p>
+
+                    <p>You can easily connect to several XMPP servers at the same time.</p>
+
+                    <p>You can also set it up to work with just one <a href="https://xmpp.org/software/servers.html">XMPP server</a> to create a fully private social platform for you and your friends. Movim is fully compatible with the most used XMPP servers such as <a href="https://www.process-one.net/en/ejabberd/">ejabberd</a> or <a href="https://prosody.im/">Prosody</a>.</p>
+                </content>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex" style="margin-top: 5rem;">
+        <div class="centered">
+            <content>
+                <h1>Blogs & Communities</h1>
+                <h3>Share and publish… <br />in real time</h3>
+                <p>Forget the ads, forget the superfluous. We designed an interface that really focuses on the content that matters for you.</p>
+
+                <p>Create a dedicated space around any topic by creating a Community, or browse thousands of existing ones.
+                Just click on the Communities link in your menu and start exploring!</p>
+            </content>
+        </div>
+        <div class="on_desktop">
+            <div class="mobile dark" style="margin-top: -5rem; margin-left: 14rem; transform: rotate(6deg) scale(1.1)">
+                <div class="screen">
+                    <img src="{{ asset('img/home/xkcd.webp') }}">
+                </div>
+            </div>
+            <div class="mobile" style="margin-top: -30rem; margin-left: 4rem; transform: rotate(-5deg) scale(1.3)">
+                <div class="screen">
+                    <img src="{{ asset('img/home/communities.webp') }}">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex third" style="margin-top: 5rem;">
+        <div>
+            <i class="material-symbols">collections</i>
+            <p>
+                Automatically links, images and videos embedding
+            </p>
+        </div>
+        <div>
+            <i class="material-symbols">comment</i>
+            <p>
+                Like and comment the posts of your contacts or from your Communities
+            </p>
+        </div>
+        <div>
+            <i class="zmdi">#</i>
+            <p>
+                Tag-based discovery system
+            </p>
+        </div>
+
+        <div>
+            <i class="material-symbols">wifi_tethering</i>
+            <p>Want to start a blog? In one click you'll be able to make your posts fully public</p>
+        </div>
+        <div>
+            <i class="material-symbols">format_size</i>
+            <p>
+                Rich text editing with <b>Markdown</b> support
+            </p>
+        </div>
+        <div>
+            <i class="material-symbols">play_for_work</i>
+            <p>Movim automatically saves your post as a <b>draft</b> while you are editing</p>
+        </div>
+    </div>
+
+    <div id="stories" class="colored pink dark" style="margin-top: 6rem; overflow: hidden;">
+        <div class="flex">
+            <div>
+                <div class="phone" style="margin: 0 auto; margin-bottom: -20rem;">
+                    <span class="icons">
+                        19:32
+                        <i class="material-symbols fill">call</i>
+                    </span>
+                    <span class="icons oppose">
+                        <i class="material-symbols">wifi</i>
+                        <i class="material-symbols">network_cell</i>
+                        <i class="material-symbols">battery_5_bar</i>
+                    </span>
+                    <div class="screen">
+                        <img src="{{ asset('img/home/story.png') }}">
+                    </div>
+                </div>
+            </div>
+            <div class="centered">
+                <content>
+                    <h1>Stories</h1>
+                    <h3>Share your journey with your friends</h3>
+                    <div>
+                        <i class="material-symbols fill">camera</i>
+                        <p>Share <b>everyday moments</b> with your contacts through photos that disappear after 24 hours</p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">mode_comment</i>
+                        <p>React to your contact Stories by <b>sending them private messages</b></p>
+                    </div>
+                    <div>
+                        <i class="material-symbols">shield_locked</i>
+                        <p>Your Stories are <b>fully hosted on your own account</b> until they are removed</p>
+                    </div>
+                </content>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex" style="margin-top: 3rem; position: relative;">
+        <div class="centered">
+            <content>
+                <h1>Chats & Chatrooms</h1>
+                <h3>Plenty of features for an awesome chat experience</h3>
+
+                <p>Start a conversation with a friend or join a multi-user chatroom in one click</p>
+                <p>Movim chats are coming with many features to give you the best chat experience across all your devices</p>
+            </content>
+        </div>
+
+        <img class="on_desktop" src="{{ asset('img/home/sitting.png') }}" style="position: absolute; top: 1.25rem; width: 13rem; left: calc(50% + 8rem)">
+        <img class="on_desktop" src="{{ asset('img/home/sitting_light.svg') }}" style="margin-top: 16rem; width: 40rem;">
+    </div>
+
+    <div class="flex">
+        <div class="on_desktop">
+            <div class="phone" style="transform: scale(0.8); margin-left: 10rem;">
+                <span class="icons">
+                    19:32
+                    <i class="material-symbols fill">call</i>
+                </span>
+                <span class="icons oppose">
+                    <i class="material-symbols">wifi</i>
+                    <i class="material-symbols">network_cell</i>
+                    <i class="material-symbols">battery_5_bar</i>
+                </span>
+                <div class="screen carousel">
+                    <img src="{{ asset('img/home/chat2.webp') }}">
+                    <img src="{{ asset('img/home/draw.webp') }}">
+                    <img src="{{ asset('img/home/stickers.webp') }}">
+                </div>
+            </div>
+            <div class="mobile" style="margin-top: -34rem; margin-left: 2rem;">
+                <div class="screen">
+                    <img src="{{ asset('img/home/emojis.webp') }}">
+                </div>
+            </div>
+        </div>
+        <div class="centered">
+            <content>
+                <div>
+                    <i class="material-symbols fill">lock</i>
+                    <p>
+                        End-to-end encrypted conversations using <a href="https://omemo.top/">OMEMO</a>.
+                    </p>
+                </div>
+                <div>
+                    <i class="material-symbols">attachment</i>
+                    <p>
+                        Share photos, videos, articles, stickers and GIFs in your conversations
+                    </p>
+                </div>
+                <div>
+                    <i class="material-symbols">reply</i>
+                    <p>
+                        Reply to messages to follow up on a conversation
+                    </p>
+                </div>
+            </content>
+        </div>
+    </div>
+
+    <div class="flex" style="margin-top: 10rem;">
+        <div class="centered">
+            <content>
+                <div>
+                    <i class="material-symbols">camera</i>
+                    <p>
+                        Take a quick photo and share it with your contacts
+                    </p>
+                </div>
+                <div>
+                    <i class="material-symbols fill">thumb_up</i>
+                    <p>
+                        React to chat messages with funny emojis
+                    </p>
+                </div>
+                <div>
+                    <i class="material-symbols">gesture</i>
+                    <p>
+                        Send nice drawings and customize your pictures before sharing them
+                    </p>
+                </div>
+                <div>
+                    <i class="material-symbols fill">edit</i>
+                    <p>
+                        Oops, you made a mistake? Correct your previous messages easily… or delete them in one click
+                    </p>
+                </div>
+            </content>
+        </div>
+        <div>
+            <div class="desktop dark" style="box-shadow: 0 3rem 4rem rgba(0,0,0,0.6);">
+                <div class="buttons"></div>
+                <div class="screen carousel">
+                    <img src="{{ asset('img/home/stickers_desktop.webp') }}">
+                    <img src="{{ asset('img/home/chatroom.webp') }}">
+                    <img src="{{ asset('img/home/chatroom.webp') }}">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="spaces" class="colored dark" style="background-color: black; background-image: url(img/home/spaces_back.jpg); height: 44rem; padding-top: 12rem; margin-top: -4rem;">
+        <div class="flex">
+            <div>
+                <img class="on_desktop" src="{{ asset('img/home/spaces_spaceship.png') }}" style="mask-image: radial-gradient(at 65% 10rem, black 10%, transparent 100%); position: absolute; height: 40rem; left: -53rem; filter: brightness(80%) blur(0.04rem);">
+                <img class="float-small on_desktop" src="{{ asset('img/home/stash_space.png') }}" style="position: absolute; width: 15rem; left: 15rem; top: 19rem; filter: brightness(80%);">
+                <img class="float on_desktop" src="{{ asset('img/home/miho_space.png') }}" style="position: absolute; width: 28rem; left: -10rem; top: 9rem;">
+            </div>
+            <div class="centered">
+                <content>
+                    <h1>Spaces</h1>
+                    <h3>Create and manage your own chat community</h3>
+                    <div>
+                        <i class="material-symbols fill">forum</i>
+                        <p>
+                            Create and organize discussion rooms
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">person_add</i>
+                        <p>
+                            Invite new members and manage their invitations
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">adaptive_audio_mic</i>
+                        <p>
+                            Create audio-rooms to discuss together on a specific topic
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">manage_accounts</i>
+                        <p>
+                            Configure your Space affiliations, promote members to admins
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols">flare</i>
+                        <p>
+                            Customize your Space with an icon, description and more
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">adaptive_audio_mic</i>
+                        <p>
+                            Movim Spaces are documented and <a href="https://xmpp.org/extensions/xep-0503.html" target="_blank">standardized in XMPP</a>
+                        </p>
+                    </div>
+                </content>
+            </div>
+        </div>
+    </div>
+
+    <div id="visio" class="colored forest dark" style="overflow: hidden; padding: 7rem 0;">
+        <div class="flex">
+            <div>
+                <div class="desktop dark on_desktop" style="margin-left: -29rem; margin-top: 3rem; margin-bottom: -16rem;filter: blur(0.2rem);">
+                    <div class="buttons"></div>
+                    <div class="screen">
+                        <img src="{{ asset('img/home/visio.webp') }}">
+                    </div>
+                </div>
+                <div class="phone on_desktop" style="position: absolute; margin-top: -26rem; margin-left: 4rem;">
+                    <span class="icons">
+                        19:32
+                        <i class="material-symbols fill">call</i>
+                    </span>
+                    <span class="icons oppose">
+                        <i class="material-symbols">wifi</i>
+                        <i class="material-symbols">network_cell</i>
+                        <i class="material-symbols">battery_5_bar</i>
+                    </span>
+                    <div class="screen">
+                        <img src="{{ asset('img/home/visio_phone.webp') }}">
+                    </div>
+                </div>
+            </div>
+
+            <div class="centered">
+                <content>
+                    <h1>Video-calls</h1>
+                    <h3>Call your contacts in one-to-one… or group calls</h3>
+                    <div>
+                        <i class="material-symbols fill">screen_share</i>
+                        <p>
+                            Share your screen or one application to your contact
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">tile_large</i>
+                        <p>
+                            Switch between different display modes for the group calls
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">tab</i>
+                        <p>
+                            Chat, read articles, discover Communities, the video-call is following you everywhere
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols fill">video_call</i>
+                        <p>
+                            Enable Wide Conference Calls with <a href="https://github.com/movim/movim/blob/master/doc/GALENER.md">Movim Galener</a>
+                        </p>
+                    </div>
+                    <div>
+                        <i class="material-symbols">check</i>
+                        <p>
+                            Nothing to install, the video-conference features relies on web standards
+                        </p>
+                    </div>
+                </content>
+            </div>
+        </div>
+    </div>
+
+    <div class="colored gray" style="overflow: hidden;" id="apps">
+        <div class="flex">
+            <div>
+                <h1>Movim can be installed on all your devices!</h1>
+                <span class="material-symbols" style="display: block; font-size: 6rem; color: gray; text-align: center; margin-top: 3rem;">
+                    install_desktop
+                </span>
+                <h3 style="padding-bottom: 0;">Movim is a Progressive Web App. <br/>
+                    Once you joined <a href="{{ route('servers.index') }}" target="_blank">one of the federated instances</a> find the logo above in your browser menu to install it as an app on your device.
+                </h3>
+            </div>
+            <div>
+                <img src="{{ asset('img/home/mobile_light.svg') }}" style="position: absolute; left: 13rem; top: 2rem;">
+                <img src="{{ asset('img/home/reading.png') }}" style="position: absolute; width: 18rem; top: 11rem; left: 2rem;">
+            </div>
+        </div>
+    </div>
+
+    <div class="colored green dark">
+        <div class="flex full">
+            <div>
+                <h1>Do more easily</h1>
+                <h3>Administrate, configure and discover</h3>
+            </div>
+        </div>
+
+        <div class="flex third">
+            <div>
+                <i class="material-symbols">search</i>
+                <p><b>Search</b> for posts, chatrooms, communities, tags and people quickly with our search tool</p>
+            </div>
+            <div>
+                <i class="material-symbols">notifications</i>
+                <p>Get <b>Push notifications</b> on all your devices when someone likes your post, mentions you or comments</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">person_add</i>
+                <p><b>Invite</b> friends to your public chatroom or add them as members to private group chats</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">cloud_sync</i>
+                <p><b>Connect to your other chat accounts</b> and integrate them as if they were XMPP ones</p>
+            </div>
+            <div>
+                <i class="material-symbols">security</i>
+                <p>As an administrator, <b>focus the suggestions</b> to only propose the content aimed for your community</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">shield_person</i>
+                <p>Easily <b>get in touch with administrators</b> if you have problems or questions</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">dark_mode</i>
+                <p>Turn on <b>Night Mode</b> to rest your eyes</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">palette</i>
+                <p>Pick an <b>Accent Color</b> to personalize Movim</p>
+            </div>
+            <div>
+                <i class="material-symbols fill">translate</i>
+                <p>Available in over <b>50 languages</b></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex full" style="margin-top: 5rem;">
+        <div>
+            <h1>Why Movim?</h1>
+            <br />
+        </div>
+    </div>
+
+    <div class="flex third">
+        <div>
+            <i class="material-symbols">code</i>
+            <h2>100% Free &<br />Open Source</h2>
+            <p>
+                Movim's source code is completely open
+                allowing anyone to study how it works to improve it,
+                share it and redistribute it freely.<br />
+                <a target="_blank" href="https://github.com/edhelas/movim">Explore the code on Github</a>
+            </p>
+        </div>
+        <div>
+            <i class="material-symbols">public</i>
+            <h2>Decentralized</h2>
+            <p>
+                Movim is based on a fully decentralized and standard network. You can create your own account on the server of your choice.
+            </p>
+        </div>
+        <div>
+            <i class="material-symbols">assignment_turned_in</i>
+            <h2>Standard by design</h2>
+            <p>
+                Built on the <a target="_blank" href="http://xmpp.org/">XMPP standard</a> Movim let you pick any server to host your data, or host your own, while still connecting with everyone.
+            </p>
+        </div>
+    </div>
+
+    <div class="flex full" style="margin-top: 4rem;" id="try">
+        <div>
+            <h1>Let's get started!</h1>
+            <h3>
+                <a target="_blank"  href="{{ route('accounts.register') }}">Create a XMPP account</a> and join one of our public instances on
+            </h3>
+        </div>
+        <div class="text-center">
+            <h1><a href="{{ route('servers.index') }}">join.movim.eu</a></h1>
+            <h4>(If you already have a XMPP account, you can directly join)</h4>
+        </div>
+    </div>
+
+    <div class="colored purple dark" style="margin-top: 7rem;" id="donate">
+        <div class="flex full" >
+            <div>
+                <h1 id="try">Donate</h1>
+                <h3>Help cover the monthly expenses or free up more time on the project!</h3>
+            </div>
+        </div>
+
+        <div class="flex">
+            <div>
+                <i class="material-symbols fill">insert_invitation</i>
+                <p>Help Movim monthly</p>
+                <a target="_blank" href="https://liberapay.com/movim/">
+                    <img style="width: 15rem;" src="{{ asset('img/home/liberapay.png') }}"/>
+                </a><br /><br />
+                <a target="_blank" href="http://patreon.com/movim">
+                    <img style="width: 15rem;" src="{{ asset('img/home/patreon.png') }}"/>
+                </a>
+            </div>
+            <div>
+                <i class="material-symbols fill">local_drink</i>
+                <p>One time donation</p>
+                <a target="_blank" href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=8QHPJDAQXT9UC">
+                    <img style="width: 15rem; margin: -0.75rem -1rem;" src="{{ asset('img/home/paypal.png') }}"/>
+                </a>
+            </div>
+        </div>
+
+        <div class="flex full" style="margin-top: 2rem;">
+            <div>
+                <h1>Movim's sponsors</h1>
+                <h3>Support us and <a href="https://www.patreon.com/movim" target="_blank">become an official sponsor</a></h3>
+            </div>
+        </div>
+
+        <div class="flex full" id="sponsors">
+            <div style="text-align: center;">
+                <a target="_blank" href="https://nlnet.nl/">
+                    <img style="height: 6rem; margin: 0 1rem;" src="{{ asset('img/home/logo_nlnet.svg') }}"/>
+                </a>
+                <a target="_blank" href="https://jmp.chat/">
+                    <img style="height: 6rem; margin: 0 1rem;" src="{{ asset('img/home/jmp.svg') }}"/>
+                </a>
+                <a target="_blank" href="https://www.process-one.net/">
+                    <img style="height: 6rem; margin: 0 1rem;" src="{{ asset('img/home/process_one.png') }}"/>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex full" style="margin-top: 4rem;">
+        <div>
+            <h1 id="try">Deploy your own Movim</h1>
+            <h3>Deploy your own self-hosted instance for your company, classroom, friends…</h3>
+        </div>
+    </div>
+
+    <div class="flex" id="install">
+        <div>
+            <i class="material-symbols">get_app</i>
+            <h2><a target="_blank" href="https://github.com/movim/movim/blob/master/INSTALL.md">Releases</a></h2>
+            <p>Follow the steps on the <a href="https://github.com/movim/movim/blob/master/INSTALL.md">Install tutorial</a> to setup Movim in a few minutes.</p>
+        </div>
+        <div>
+            <i class="material-symbols">unarchive</i>
+            <h2><a target="_blank" href="https://github.com/delonium/movim-container">Container Image</a></h2>
+            <p>Conveniently deploy Movim with Docker or Podman. Maintained by <a target="_blank" href="https://github.com/delonium">Dewiq</a>.</p>
+        </div>
+    </div>
+
+    <div id="whoami" class="colored blue dark" style="margin-top: 6rem; padding-bottom: 5rem;">
+        <div class="flex">
+            <div>
+                <h1>About me</h1>
+
+                <p>Hi! I'm Tim, <a href="https://edhelas.movim.eu/">aka edhelas</a>.</p>
+                <p>I live in a small village in the French Alps <img class="emoji" src="https://mov.im/theme/img/emojis/svg/1f3d4.svg"> with my cat Eöle <img class="emoji" src="https://mov.im/theme/img/emojis/svg/1f63a.svg"> and work as a social platform web programmer for 10 years now.</p>
+
+
+                <p>I founded <a href="https://github.com/movim/movim" target="_blank">Movim</a> in 2010 as a hobby project and I'm still maintaining it after all these years!</p>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: center;">
+                <img src="{{ asset('img/home/me.jpg') }}" style="max-height: 18rem; border-radius: 1rem; margin: 1rem;">
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center dark">
+        <p style="text-align: center;">Copyright 2008 - 2026 – <a href="https://edhelas.movim.eu/">Timothée Jaussoin</a></p>
+        <p style="text-align: center;">Graphical design by <a href="https://lematougraphe.fr/">Rimou</a> | Custom emojis by <a href="https://volpeon.ink/">Volpeon</a></p>
+    </footer>
+</body>
+
+</html>

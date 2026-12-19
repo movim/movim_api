@@ -34,29 +34,29 @@
     <link rel="stylesheet" href="https://mov.im/theme/css/elevation.css?4" type="text/css" />
     <link rel="stylesheet" href="https://mov.im/theme/css/chip.css?4" type="text/css" />
 
-    <link rel="stylesheet" href="/css/movim.css?13" type="text/css" />
-    <link rel="stylesheet" href="/css/fonts.css?4" type="text/css" />
+    <link rel="stylesheet" href="{{ asset('css/movim.css') }}?v={{ filemtime(public_path('css/movim.css')) }}" type="text/css" />
+    <link rel="stylesheet" href="{{ asset('css/fonts.css') }}?v={{ filemtime(public_path('css/fonts.css')) }}" type="text/css" />
 
     <meta name="description" property="description" content="Explore and join the Movim network">
 
-    <meta property="og:url" content="https://join.movim.eu">
+    <meta property="og:url" content="{{ route('servers.index') }}">
     <meta property="og:title" content="{{ config('app.name', 'Laravel') }} @isset($title)· {{ $title }} @endisset">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ config('app.name', 'Laravel') }}">
     <meta property="og:description" content="Explore and join the Movim network">
-    <meta property="og:image" content="/img/banner.png"/>
+    <meta property="og:image" content="{{ asset('img/banner.png') }}"/>
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{ config('app.name', 'Laravel') }} @isset($title)· {{ $title }} @endisset">
-    <meta name="twitter:domain" content="join.movim.eu">
+    <meta name="twitter:domain" content="{{ route('servers.index') }}">
     <meta name="twitter:description" content="Explore and join the Movim network">
-    <meta name="twitter:image" content="/img/banner.png"/>
+    <meta name="twitter:image" content="{{ asset('img/banner.png') }}"/>
 
-    <meta name="image" property="image" content="/img/banner.png">
+    <meta name="image" property="image" content="{{ asset('img/banner.png') }}">
 
-    <link rel="icon" type="image/png" href="img/48.png" sizes="48x48">
-    <link rel="icon" type="image/png" href="img/96.png" sizes="96x96">
-    <link rel="icon" type="image/png" href="img/128.png" sizes="128x128">
+    <link rel="icon" type="image/png" href="{{ asset('img/48.png') }}" sizes="48x48">
+    <link rel="icon" type="image/png" href="{{ asset('img/96.png') }}" sizes="96x96">
+    <link rel="icon" type="image/png" href="{{ asset('img/128.png') }}" sizes="128x128">
     <!-- Scripts -->
     <script>
         window.Laravel = <?php echo json_encode([
@@ -71,7 +71,7 @@
             <ul class="list thick">
             <li>
                 <span class="primary icon gray">
-                    <a href="{{ route('servers.index') }}"><img src="https://movim.eu/img/vectorial.svg"></a>
+                    <a href="{{ route('servers.index') }}"><img src="{{ asset('/img/home/vectorial.svg') }}"></a>
                 </span>
                 <div>
                     <a class="button color oppose" href="{{ route('accounts.panel') }}">
@@ -95,7 +95,7 @@
                             <a href="{{ route('accounts.recover') }}">Account Panel</a>
                             - <a href="/api">API & Tools</a>
                             - <a href="https://github.com/movim/movim_api">Github sources</a>
-                            - <a href="https://movim.eu/">movim.eu</a>
+                            - <a href="{{ route('home') }}">movim.eu</a>
                         </p>
                     </div>
                 </li>
