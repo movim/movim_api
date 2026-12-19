@@ -136,7 +136,7 @@
                 </p>
 
                 <div class="progress-bar" data-year-goal="10000€" >
-                    <span class="progress-bar-fill" style="width: 30%">2300€</span>
+                    <span class="progress-bar-fill" style="width: 40%">3933€</span>
                 </div>
                 <div class="status-goals">
                     <div class="goal" style="width: 10%"><span class="cost">1000€</span>Basic costs covered</div>
