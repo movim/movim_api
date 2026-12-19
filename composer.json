@@ -14,7 +14,8 @@
         "guzzlehttp/guzzle": "^7.11",
         "doctrine/dbal": "^4.4",
         "scyllaly/hcaptcha": "^4.5",
-        "movim/feedcleaner": "dev-master#e34e0e8"
+        "movim/feedcleaner": "dev-master#e34e0e8",
+        "stevebauman/location": "^7.8"
     },
     "require-dev": {
         "fzaninotto/faker": "~1.4",

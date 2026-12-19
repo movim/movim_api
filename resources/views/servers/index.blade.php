@@ -65,6 +65,9 @@
             <div>
                 <p class="line">
                     <span class="info">{{ $server->version }}</span>
+                    @if ($server->country)
+                        <span class="info">{{ $server->country }}</span>
+                    @endif
                     <a href="https://{{ $server->domain }}" target="_blank">{{ $server->domain }}</a>
                 </p>
                 <p class="line two">{{ $server->description}}</p>
